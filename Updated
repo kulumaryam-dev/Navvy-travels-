@@ -1,0 +1,172 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navvy | Intentional Travel Planning</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #fafafa;
+      color: #1a1a1a;
+      line-height: 1.6;
+    }
+    header {
+      padding: 80px 10%;
+      background: linear-gradient(135deg, #0f172a, #020617);
+      color: #fff;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+    section {
+      padding: 70px 10%;
+    }
+    .pill {
+      display: inline-block;
+      background: #e5e7eb;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    .price {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 10px 0;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    button {
+      margin-top: 20px;
+      background: #0f172a;
+      color: #fff;
+      border: none;
+      padding: 14px 22px;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover {
+      opacity: 0.9;
+    }
+    .flow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .flow div {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      flex: 1;
+      min-width: 220px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    }
+    footer {
+      padding: 50px 10%;
+      background: #020617;
+      color: #cbd5f5;
+    }
+    footer p {
+      max-width: 600px;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>Navvy</h1>
+  <p>Intentional travel planning for people who want freedom, clarity, and zero group-chat stress.</p>
+</header><section>
+  <span class="pill">Who we’re for</span>
+  <h2>Travel, without waiting for anyone else</h2>
+  <p>Navvy is built for solo and duo travellers — founders, professionals, creatives — who want to decompress, explore, or reset on their own terms.</p>
+</section><section>
+  <span class="pill">Our Tiers</span>
+  <h2>Choose how much support you want</h2>  <div class="grid">
+    <div class="card">
+      <h3>Tier 1 — Self-Guided</h3>
+      <div class="price">₦120,000</div>
+      <ul>
+        <li>Destination viability check</li>
+        <li>Visa requirements overview</li>
+        <li>Budget ranges</li>
+        <li>Best travel window</li>
+      </ul>
+      <button>Get Started</button>
+    </div><div class="card">
+  <h3>Tier 2 — Signature Planning</h3>
+  <div class="price">₦450,000</div>
+  <ul>
+    <li>Fully personalised travel plan</li>
+    <li>Flights & hotel strategy</li>
+    <li>Airport navigation & lounges</li>
+    <li>Prayer spaces & rest stops</li>
+    <li>Email support</li>
+  </ul>
+  <button>Start Planning</button>
+</div>
+
+<div class="card">
+  <h3>Tier 3 — Concierge</h3>
+  <div class="price">Custom</div>
+  <ul>
+    <li>End-to-end coordination</li>
+    <li>Priority support</li>
+    <li>Agent matched to destination</li>
+    <li>Ongoing adjustments</li>
+  </ul>
+  <button>Request Access</button>
+</div>
+
+  </div>
+</section><section>
+  <span class="pill">How it works</span>
+  <h2>Simple. Calm. Efficient.</h2>
+  <div class="flow">
+    <div>
+      <h4>1. Payment</h4>
+      <p>Select a tier and complete payment.</p>
+    </div>
+    <div>
+      <h4>2. Questionnaire</h4>
+      <p>Answer our detailed travel questionnaire.</p>
+    </div>
+    <div>
+      <h4>3. Curation</h4>
+      <p>Your personalised plan is delivered within 48 hours.</p>
+    </div>
+  </div>
+</section><section>
+  <span class="pill">Philosophy</span>
+  <h2>No group trips. Ever.</h2>
+  <p>Navvy does not run scheduled group trips. Group travel is available only on request. Our default is independence, flexibility, and thoughtful planning.</p>
+</section><footer>
+  <h3>Navvy</h3>
+  <p>Travel planning for people who value autonomy, taste, and time.</p>
+</footer></body>
+</html>
